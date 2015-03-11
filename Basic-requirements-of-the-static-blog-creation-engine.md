@@ -6,6 +6,7 @@ This config file will also say how many posts to have on the front page at any g
 
 ## Content Structure ##
 
+```
 Root folder
 |-index.html 
 |~archives/
@@ -13,6 +14,7 @@ Root folder
 |  |-`2015-01.html
 |  |-`2015-02.html
 |  |-`2015-03.html
+```
 
 Other files may be placed inside the root folder which should be left alone by the blog engine. These might include pages like about.html etc
 
